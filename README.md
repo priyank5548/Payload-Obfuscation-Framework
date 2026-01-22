@@ -1,6 +1,8 @@
 ![GitHub repo size](https://img.shields.io/github/repo-size/priyank5548/Payload-Obfuscation-Framework)
 ![GitHub stars](https://img.shields.io/github/stars/priyank5548/Payload-Obfuscation-Framework)
 ![GitHub forks](https://img.shields.io/github/forks/priyank5548/Payload-Obfuscation-Framework)
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+
 
 # Payload Obfuscation Framework
 
@@ -48,3 +50,4 @@ python3 payload_framework.py --payload "bash -i" --methods base64,xor,escape --x
 
 
 This project is for educational and defensive security research only.
+
